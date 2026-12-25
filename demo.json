@@ -71,7 +71,12 @@
    "say": {
     "en": "What a customer sees: the menu, three ways to check out, the order placed, and the thanks after.",
     "km": "អ្វីដែលអតិថិជនឃើញ៖ ម៉ឺនុយ វិធីបញ្ជាទិញបីយ៉ាង ការបញ្ជាទិញដែលបានដាក់ និងការអរគុណបន្ទាប់ពីនោះ។"
-   }
+   },
+   "covers": [
+    "Storefront.dc.html",
+    "CheckoutDelivery.dc.html",
+    "Thank.dc.html"
+   ]
   },
   {
    "id": "page-3",
