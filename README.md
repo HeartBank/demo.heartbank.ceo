@@ -245,3 +245,7 @@ and div balance alone will not catch a splice that lands inside an attribute.
 ⚠️ **For any file with a `<script>`, also `node --check` the extracted script and then run it.**
 Structural checks cannot see a syntax error; that shipped here once, and the page rendered perfectly
 while doing nothing at all.
+
+## The front page and the wall (2026-12-25)
+
+They come from the template every demo site shares: `kit/` is a copy of `brand.333.eco/demo/`, never edited here. This site's own words, colors and groups are in `demo.json`. After any change: `node kit/shots.mjs`, then `python3 kit/check.py`. The drawings themselves are not touched by it: they are dated records.

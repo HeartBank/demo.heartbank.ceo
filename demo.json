@@ -1,0 +1,180 @@
+{
+ "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/).",
+ "host": "demo.heartbank.ceo",
+ "name": "heartbank.ceo",
+ "body": "heartbank",
+ "accent": [
+  "#15803d",
+  "#3fa564"
+ ],
+ "canvases": [
+  {}
+ ],
+ "hero": {
+  "pins": [
+   "Storefront.dc.html",
+   "Thank.dc.html",
+   "Counter.dc.html",
+   "Rider.dc.html",
+   "Confirm.dc.html"
+  ],
+  "lede": {
+   "en": "HeartBank® Shops, from the menu to the counter to the rider. Home Coffee is the first shop. These are drawings. They charge nobody.",
+   "km": "HeartBank® Shops ចាប់ពីម៉ឺនុយ ដល់បញ្ជរ និងអ្នកដឹក។ Home Coffee ជាហាងដំបូង។ ទាំងនេះជាគំនូរ។ វាមិនគិតប្រាក់ពីនរណាទេ។"
+  }
+ },
+ "og": {
+  "title": "HeartBank® Shops: drawings",
+  "description": "HeartBank® Shops, drawn screen by screen, and a walkthrough you can use. Home Coffee is the first shop. Nothing here charges anyone.",
+  "alt": "A woman draws a phone screen at a table. Screens of HeartBank Shops hang from a line on the wall above her."
+ },
+ "start": {
+  "href": "home-coffee-walkthrough.html",
+  "name": {
+   "en": "The Home Coffee walkthrough",
+   "km": "សាកល្បងហាង Home Coffee"
+  },
+  "say": {
+   "en": "Order as a customer, then switch sides: run the shop, make it, hand it over, or ride it across town. It works, and nothing in it charges anyone.",
+   "km": "បញ្ជាទិញក្នុងនាមជាអតិថិជន រួចប្តូរតួនាទី៖ ដំណើរការហាង ធ្វើកាហ្វេ ប្រគល់ ឬដឹកឆ្លងទីក្រុង។ វាប្រើបាន ហើយមិនគិតប្រាក់ពីនរណាឡើយ។"
+  }
+ },
+ "groups": [
+  {
+   "id": "page-1",
+   "pages": [
+    "page-1"
+   ],
+   "name": {
+    "en": "heartbank.ceo",
+    "km": "heartbank.ceo"
+   },
+   "say": {
+    "en": "The Office of the CEO, the search for a shop near you, and how a shop opens.",
+    "km": "ការិយាល័យប្រធានប្រតិបត្តិ ការស្វែងរកហាងនៅជិតអ្នក និងរបៀបបើកហាង។"
+   },
+   "covers": [
+    "Find.dc.html",
+    "OpenShop.dc.html",
+    "Main.dc.html"
+   ]
+  },
+  {
+   "id": "page-2",
+   "pages": [
+    "page-2"
+   ],
+   "name": {
+    "en": "<tag>.heartbank.ceo",
+    "km": "<tag>.heartbank.ceo"
+   },
+   "say": {
+    "en": "What a customer sees: the menu, three ways to check out, the order placed, and the thanks after.",
+    "km": "អ្វីដែលអតិថិជនឃើញ៖ ម៉ឺនុយ វិធីបញ្ជាទិញបីយ៉ាង ការបញ្ជាទិញដែលបានដាក់ និងការអរគុណបន្ទាប់ពីនោះ។"
+   }
+  },
+  {
+   "id": "page-3",
+   "pages": [
+    "page-3"
+   ],
+   "name": {
+    "en": "counter.heartbank.ceo",
+    "km": "counter.heartbank.ceo"
+   },
+   "say": {
+    "en": "Where the shop is run, on a phone behind the counter. Staff see the orders; the owner sees everything.",
+    "km": "កន្លែងដំណើរការហាង នៅលើទូរសព្ទក្រោយបញ្ជរ។ បុគ្គលិកឃើញការបញ្ជាទិញ ម្ចាស់ហាងឃើញទាំងអស់។"
+   }
+  },
+  {
+   "id": "page-4",
+   "pages": [
+    "page-4"
+   ],
+   "name": {
+    "en": "rider.heartbank.ceo",
+    "km": "rider.heartbank.ceo"
+   },
+   "say": {
+    "en": "A rider's two screens: whose turn it is, and delivered.",
+    "km": "អេក្រង់ពីររបស់អ្នកដឹក៖ វេនរបស់នរណា និងបានដឹកដល់ហើយ។"
+   }
+  },
+  {
+   "id": "page-5",
+   "pages": [
+    "page-5"
+   ],
+   "name": {
+    "en": "admin.heartbank.ceo",
+    "km": "admin.heartbank.ceo"
+   },
+   "say": {
+    "en": "The platform's own desk, on a computer.",
+    "km": "តុការងាររបស់វេទិកា នៅលើកុំព្យូទ័រ។"
+   },
+   "covers": [
+    "Admin.dc.html",
+    "AdminShops.dc.html",
+    "AdminReports.dc.html"
+   ]
+  },
+  {
+   "id": "treasury",
+   "name": {
+    "en": "thank.heartbank.org",
+    "km": "thank.heartbank.org"
+   },
+   "parts": [
+    {
+     "pages": [
+      "page-6"
+     ],
+     "name": {
+      "en": "Gift codes",
+      "km": "កូដអំណោយ"
+     },
+     "say": {
+      "en": "A gift code from a family shop, attached to a thank: the Kitty Keeper's switches, the sender, the person it is for, and the thank that comes back.",
+      "km": "កូដអំណោយពីហាងគ្រួសារ ភ្ជាប់ជាមួយការអរគុណ៖ ការកំណត់របស់អ្នករក្សា Family Kitty អ្នកផ្ញើ អ្នកទទួល និងការអរគុណត្រឡប់មកវិញ។"
+     }
+    },
+    {
+     "pages": [
+      "page-7"
+     ],
+     "name": {
+      "en": "B-Treat",
+      "km": "B-Treat"
+     },
+     "say": {
+      "en": "When one person has thanked another with an hour, their Family Kitty℠ covers one item at a shop the Kitty Keeper chose.",
+      "km": "ពេលមនុស្សម្នាក់បានអរគុណម្នាក់ទៀតដោយមួយម៉ោង Family Kitty℠ របស់ពួកគេចេញថ្លៃទំនិញមួយមុខ នៅហាងដែលអ្នករក្សា Family Kitty បានជ្រើស។"
+     }
+    }
+   ],
+   "links": [
+    {
+     "href": "treasury-gift-walkthrough.html",
+     "name": {
+      "en": "A gift with a thank",
+      "km": "អំណោយជាមួយការអរគុណ"
+     },
+     "say": {
+      "en": "Thank someone with a coffee instead of a tip, then open the code as the person it is for. Nothing in it charges anyone.",
+      "km": "អរគុណនរណាម្នាក់ដោយកាហ្វេជំនួសឱ្យប្រាក់ រួចបើកកូដក្នុងនាមជាអ្នកទទួល។ វាមិនគិតប្រាក់ពីនរណាឡើយ។"
+     }
+    }
+   ]
+  }
+ ],
+ "small": {
+  "en": "HeartBank® is a data bank of gratitude. It is not a chartered bank or financial institution; it does not provide banking services, hold deposits, or extend credit. These are drawings, not the shop: nothing here takes an order, moves money or charges anyone, and every price, name and order is made up for the design, except Home Coffee's own menu. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.",
+  "km": "HeartBank® ជាឃ្លាំងទិន្នន័យនៃការដឹងគុណ។ វាមិនមែនជាធនាគារមានអាជ្ញាប័ណ្ណ ឬស្ថាប័នហិរញ្ញវត្ថុទេ ហើយមិនផ្តល់សេវាធនាគារ មិនទទួលរក្សាប្រាក់បញ្ញើ ឬផ្តល់ឥណទានឡើយ។ ទាំងនេះជាគំនូរ មិនមែនហាងពិតទេ៖ គ្មានអ្វីនៅទីនេះទទួលការបញ្ជាទិញ ផ្លាស់ទីប្រាក់ ឬគិតប្រាក់ពីនរណាឡើយ ហើយតម្លៃ ឈ្មោះ និងការបញ្ជាទិញទាំងអស់គ្រាន់តែបង្កើតឡើងសម្រាប់គំនូរ លើកលែងតែម៉ឺនុយរបស់ Home Coffee។ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ។ ទំព័រនេះមិនបង្ហាញក្នុងម៉ាស៊ីនស្វែងរកទេ តែអាចចែករំលែកតាមតំណបាន។ ទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។"
+ },
+ "media": {
+  "register": "M-0089",
+  "credit": "HeartBank®"
+ }
+}
